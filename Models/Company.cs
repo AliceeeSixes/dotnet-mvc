@@ -1,0 +1,12 @@
+using System;
+
+namespace dotnet_mvc.Models;
+
+public class Company
+{
+    public int Id { get; set; }
+
+    public string Name { get; set; }
+
+    public string Industry { get; set; }
+}
