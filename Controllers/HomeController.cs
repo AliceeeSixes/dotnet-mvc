@@ -26,23 +26,90 @@ public class HomeController : Controller
         return View();
     }
 
+    // Companies
     public IActionResult Companies()
     {
         var allCompanies = _context.Companies.ToList();
         return View(allCompanies);
     }
 
-    public IActionResult CreateEditCompany()
+    public IActionResult CreateEditCompany(int? id)
     {
+        if (id != null)
+        {
+            var companyInDb = _context.Companies.SingleOrDefault(company => company.Id == id);
+            return View(companyInDb);
+        }
+
+
         return View();
     }
 
     public IActionResult CreateEditCompanyPost(Company model)
     {
-        _context.Companies.Add(model);
+        if (model.Id == 0)
+        {
+            _context.Companies.Add(model);
+        }
+        else
+        {
+            _context.Companies.Update(model);
+        }
+        
         _context.SaveChanges();
 
         return RedirectToAction("Companies");
+    }
+
+    public IActionResult DeleteCompany(int id)
+    {
+        var companyInDb = _context.Companies.SingleOrDefault(company => company.Id == id);
+        _context.Companies.Remove(companyInDb);
+        _context.SaveChanges();
+        return RedirectToAction("Companies");
+    }
+
+    // Employees
+    public IActionResult Employees()
+    {
+        var allEmployees = _context.Employees.ToList();
+        return View(allEmployees);
+    }
+
+    public IActionResult CreateEditEmployee(int? id)
+    {
+        if (id != null)
+        {
+            var employeeInDb = _context.Employees.SingleOrDefault(employee => employee.Id == id);
+            return View(employeeInDb);
+        }
+
+
+        return View();
+    }
+
+    public IActionResult CreateEditEmployeePost(Employee model)
+    {
+        if (model.Id == 0)
+        {
+            _context.Employees.Add(model);
+        }
+        else
+        {
+            _context.Employees.Update(model);
+        }
+        
+        _context.SaveChanges();
+
+        return RedirectToAction("Employees");
+    }
+
+    public IActionResult DeleteEmployee(int id)
+    {
+        var employeeInDb = _context.Employees.SingleOrDefault(employee => employee.Id == id);
+        _context.Employees.Remove(employeeInDb);
+        _context.SaveChanges();
+        return RedirectToAction("Employees");
     }
 
     [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]

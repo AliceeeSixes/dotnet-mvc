@@ -1,0 +1,46 @@
+﻿@{
+    ViewData["Title"] = "Employees";
+}
+
+@model List<Employee>
+
+<div class="text-center">
+    <h1 class="display-4">Employees</h1>
+    <a asp-action="CreateEditEmployee" class="btn btn-primary">Create New</a>
+
+    <br />
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @{
+                foreach (var employee in Model)
+                {
+                    <tr>
+                        <td>
+                            @employee.Id
+                        </td>
+                        <td>
+                            @employee.FirstName
+                        </td>
+                        <td>
+                            @employee.LastName
+                        </td>
+                        <td>
+                            <a asp-action="CreateEditEmployee" asp-route-id="@employee.Id">Edit</a>
+                            <a asp-action="DeleteEmployee" asp-route-id="@employee.Id">Delete</a>
+                        </td>
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
+</div>
