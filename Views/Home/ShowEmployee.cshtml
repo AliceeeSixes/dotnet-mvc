@@ -1,0 +1,31 @@
+﻿@{
+    ViewData["Title"] = "Employees";
+}
+
+@model Employee
+
+<div class="text-center">
+    <h1 class="display-4">Employee</h1>
+    <a asp-action="CreateEditEmployee" class="btn btn-primary" asp-route-id="@Model.Id">Edit</a>
+
+    <br />
+
+
+    <div>
+        <table class="table">
+            <tbody>
+                <tr>
+                    <td>@Model.FirstName</td>
+                </tr>
+                <tr>
+                    <td>@Model.LastName</td>
+                </tr>
+                <tr>
+                    <td>@Model.Company.Name</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+
+</div>

@@ -13,7 +13,6 @@
     <table class="table">
         <thead>
             <tr>
-                <th>Id</th>
                 <th>Name</th>
                 <th>Industry</th>
                 <th>Actions</th>
@@ -26,10 +25,7 @@
                 {
                     <tr>
                         <td>
-                            @company.Id
-                        </td>
-                        <td>
-                            @company.Name
+                            <a asp-action="ShowCompany" asp-route-id="@company.Id">@company.Name</a>
                         </td>
                         <td>
                             @company.Industry

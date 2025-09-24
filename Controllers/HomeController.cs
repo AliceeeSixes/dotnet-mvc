@@ -1,6 +1,7 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 using dotnet_mvc.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace dotnet_mvc.Controllers;
 
@@ -37,7 +38,7 @@ public class HomeController : Controller
     {
         if (id != null)
         {
-            var companyInDb = _context.Companies.SingleOrDefault(company => company.Id == id);
+            var companyInDb = _context.Companies.Where(company => company.Id == id).FirstOrDefault();
             return View(companyInDb);
         }
 
@@ -63,10 +64,16 @@ public class HomeController : Controller
 
     public IActionResult DeleteCompany(int id)
     {
-        var companyInDb = _context.Companies.SingleOrDefault(company => company.Id == id);
+        var companyInDb = _context.Companies.Where(company => company.Id == id).FirstOrDefault();
         _context.Companies.Remove(companyInDb);
         _context.SaveChanges();
         return RedirectToAction("Companies");
+    }
+
+    public IActionResult ShowCompany(int id)
+    {
+        var companyInDb = _context.Companies.Where(company => company.Id == id).Include("Employees").FirstOrDefault();
+        return View(companyInDb);
     }
 
     // Employees
@@ -80,7 +87,7 @@ public class HomeController : Controller
     {
         if (id != null)
         {
-            var employeeInDb = _context.Employees.SingleOrDefault(employee => employee.Id == id);
+            var employeeInDb = _context.Employees.Where(employee => employee.Id == id).FirstOrDefault();
             return View(employeeInDb);
         }
 
@@ -90,8 +97,10 @@ public class HomeController : Controller
 
     public IActionResult CreateEditEmployeePost(Employee model)
     {
+        
         if (model.Id == 0)
         {
+
             _context.Employees.Add(model);
         }
         else
@@ -106,10 +115,17 @@ public class HomeController : Controller
 
     public IActionResult DeleteEmployee(int id)
     {
-        var employeeInDb = _context.Employees.SingleOrDefault(employee => employee.Id == id);
+        var employeeInDb = _context.Employees.Where(employee => employee.Id == id).FirstOrDefault();
         _context.Employees.Remove(employeeInDb);
         _context.SaveChanges();
         return RedirectToAction("Employees");
+    }
+
+    public IActionResult ShowEmployee(int id)
+    {
+        var employeeInDb = _context.Employees.Where(employee => employee.Id == id).Include("Company").FirstOrDefault();
+        Console.WriteLine(employeeInDb);
+        return View(employeeInDb);
     }
 
     [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]

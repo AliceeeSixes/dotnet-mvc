@@ -5,7 +5,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
-builder.Services.AddDbContext<MvcDbContext>(options => options.UseInMemoryDatabase("MvcDb"));
+builder.Services.AddDbContext<MvcDbContext>(options => options.UseSqlite(builder.Configuration.GetConnectionString("DB")));
 
 var app = builder.Build();
 

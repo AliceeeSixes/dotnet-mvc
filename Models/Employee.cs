@@ -10,4 +10,8 @@ public class Employee
 
     public string LastName { get; set; }
 
+    public int CompanyId { get; set; }
+
+    public Company Company { get; set; }
+
 }
