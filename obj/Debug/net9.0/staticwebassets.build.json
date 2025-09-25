@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "FwjakKjTSVtqPeaItWh+OwntiROeRpl0QWgLCS8PNec=",
+  "Hash": "RNC+We1xm41ke5WpIoZ/4bX1/Lp0IWUtrnzo0IM9Evg=",
   "Source": "dotnet-mvc",
   "BasePath": "_content/dotnet-mvc",
   "Mode": "Default",
@@ -2726,12 +2726,33 @@
       "OriginalItemSpec": "wwwroot/lib/jquery/LICENSE.txt"
     },
     {
-      "Identity": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/93a8e400-a940-4899-ad5e-16f09353136f.webp",
+      "Identity": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/8399714a-60fd-4ce2-9e7b-ed4e3c5158d4.webp",
       "SourceId": "dotnet-mvc",
       "SourceType": "Discovered",
       "ContentRoot": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/",
       "BasePath": "_content/dotnet-mvc",
-      "RelativePath": "uploads/93a8e400-a940-4899-ad5e-16f09353136f#[.{fingerprint}]?.webp",
+      "RelativePath": "uploads/8399714a-60fd-4ce2-9e7b-ed4e3c5158d4#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "6hopjef9ua",
+      "Integrity": "1pyZGAREwBWKpM8n45vB7iczmFD4EXSjxVA+plPskc0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/uploads/8399714a-60fd-4ce2-9e7b-ed4e3c5158d4.webp"
+    },
+    {
+      "Identity": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/eff3a25a-e24c-427b-946d-7b55b9a2ce98.webp",
+      "SourceId": "dotnet-mvc",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/",
+      "BasePath": "_content/dotnet-mvc",
+      "RelativePath": "uploads/eff3a25a-e24c-427b-946d-7b55b9a2ce98#[.{fingerprint}]?.webp",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -2744,7 +2765,7 @@
       "Integrity": "weSxrq7bnQV4QlyoDISlGmTzMlaGrfn5rY9ionrYEgM=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/uploads/93a8e400-a940-4899-ad5e-16f09353136f.webp"
+      "OriginalItemSpec": "wwwroot/uploads/eff3a25a-e24c-427b-946d-7b55b9a2ce98.webp"
     }
   ],
   "Endpoints": [
@@ -21903,8 +21924,90 @@
       ]
     },
     {
-      "Route": "uploads/93a8e400-a940-4899-ad5e-16f09353136f.d58uo2o6hg.webp",
-      "AssetFile": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/93a8e400-a940-4899-ad5e-16f09353136f.webp",
+      "Route": "uploads/8399714a-60fd-4ce2-9e7b-ed4e3c5158d4.6hopjef9ua.webp",
+      "AssetFile": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/8399714a-60fd-4ce2-9e7b-ed4e3c5158d4.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "27046"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1pyZGAREwBWKpM8n45vB7iczmFD4EXSjxVA+plPskc0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 15:47:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6hopjef9ua"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/8399714a-60fd-4ce2-9e7b-ed4e3c5158d4.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1pyZGAREwBWKpM8n45vB7iczmFD4EXSjxVA+plPskc0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/8399714a-60fd-4ce2-9e7b-ed4e3c5158d4.webp",
+      "AssetFile": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/8399714a-60fd-4ce2-9e7b-ed4e3c5158d4.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "27046"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1pyZGAREwBWKpM8n45vB7iczmFD4EXSjxVA+plPskc0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 15:47:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-1pyZGAREwBWKpM8n45vB7iczmFD4EXSjxVA+plPskc0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/eff3a25a-e24c-427b-946d-7b55b9a2ce98.d58uo2o6hg.webp",
+      "AssetFile": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/eff3a25a-e24c-427b-946d-7b55b9a2ce98.webp",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -21925,7 +22028,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 25 Sep 2025 12:59:07 GMT"
+          "Value": "Thu, 25 Sep 2025 15:46:20 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -21939,7 +22042,7 @@
         },
         {
           "Name": "label",
-          "Value": "uploads/93a8e400-a940-4899-ad5e-16f09353136f.webp"
+          "Value": "uploads/eff3a25a-e24c-427b-946d-7b55b9a2ce98.webp"
         },
         {
           "Name": "integrity",
@@ -21948,8 +22051,8 @@
       ]
     },
     {
-      "Route": "uploads/93a8e400-a940-4899-ad5e-16f09353136f.webp",
-      "AssetFile": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/93a8e400-a940-4899-ad5e-16f09353136f.webp",
+      "Route": "uploads/eff3a25a-e24c-427b-946d-7b55b9a2ce98.webp",
+      "AssetFile": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/eff3a25a-e24c-427b-946d-7b55b9a2ce98.webp",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -21970,7 +22073,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Thu, 25 Sep 2025 12:59:07 GMT"
+          "Value": "Thu, 25 Sep 2025 15:46:20 GMT"
         },
         {
           "Name": "Cache-Control",

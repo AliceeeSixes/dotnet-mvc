@@ -7,20 +7,21 @@
 <div class="text-center">
     <h1 class="display-4">Company</h1>
     <a asp-action="CreateEditCompany" class="btn btn-primary" asp-route-id="@Model.Id">Edit</a>
+    <a asp-action="DeleteCompany" class="btn btn-secondary" asp-route-id="@Model.Id">Delete</a>
+                                
 
     <br />
 
     <div>
-        <table class="table">
-            <tbody>
-                <tr>
-                    <td>Name: @Model.Name</td>
-                </tr>
-                <tr>
-                    <td>Industry: @Model.Industry</td>
-                </tr>
-            </tbody>
-        </table>
+        <div class="d-flex flex-row justify-content-center">
+            <div>
+                <img src="@Model.ImagePath" height="40" width="40"/>
+            </div>
+            <div class="d-flex flex-column">
+                <span>Name: @Model.Name</span>
+                <span>Industry: @Model.Industry</span>
+            </div>
+        </div>
 
         <br>
 

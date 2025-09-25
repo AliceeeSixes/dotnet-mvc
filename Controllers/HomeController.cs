@@ -87,7 +87,7 @@ public class HomeController : Controller
                 await Logo.CopyToAsync(stream);
             }
 
-            model.ImagePath = "/logos" + fileName;
+            model.ImagePath = "/uploads/" + fileName;
         }
 
 
