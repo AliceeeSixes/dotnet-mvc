@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "ucH/b0V4YRln0ogx8/ilmqT5SzcELW9Lm4MW2Ex06d0=",
+  "Hash": "FwjakKjTSVtqPeaItWh+OwntiROeRpl0QWgLCS8PNec=",
   "Source": "dotnet-mvc",
   "BasePath": "_content/dotnet-mvc",
   "Mode": "Default",
@@ -2724,6 +2724,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot/lib/jquery/LICENSE.txt"
+    },
+    {
+      "Identity": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/93a8e400-a940-4899-ad5e-16f09353136f.webp",
+      "SourceId": "dotnet-mvc",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/",
+      "BasePath": "_content/dotnet-mvc",
+      "RelativePath": "uploads/93a8e400-a940-4899-ad5e-16f09353136f#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "d58uo2o6hg",
+      "Integrity": "weSxrq7bnQV4QlyoDISlGmTzMlaGrfn5rY9ionrYEgM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/uploads/93a8e400-a940-4899-ad5e-16f09353136f.webp"
     }
   ],
   "Endpoints": [
@@ -21878,6 +21899,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-3DFiegc2iKK88Ppo8dYwD8G8uooRYBWB1cSv6eWSkt4="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/93a8e400-a940-4899-ad5e-16f09353136f.d58uo2o6hg.webp",
+      "AssetFile": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/93a8e400-a940-4899-ad5e-16f09353136f.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24990"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"weSxrq7bnQV4QlyoDISlGmTzMlaGrfn5rY9ionrYEgM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 12:59:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "d58uo2o6hg"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/93a8e400-a940-4899-ad5e-16f09353136f.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-weSxrq7bnQV4QlyoDISlGmTzMlaGrfn5rY9ionrYEgM="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/93a8e400-a940-4899-ad5e-16f09353136f.webp",
+      "AssetFile": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/93a8e400-a940-4899-ad5e-16f09353136f.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24990"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"weSxrq7bnQV4QlyoDISlGmTzMlaGrfn5rY9ionrYEgM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 12:59:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-weSxrq7bnQV4QlyoDISlGmTzMlaGrfn5rY9ionrYEgM="
         }
       ]
     }

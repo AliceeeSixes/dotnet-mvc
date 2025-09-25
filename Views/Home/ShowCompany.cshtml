@@ -14,10 +14,10 @@
         <table class="table">
             <tbody>
                 <tr>
-                    <td>@Model.Name</td>
+                    <td>Name: @Model.Name</td>
                 </tr>
                 <tr>
-                    <td>@Model.Industry</td>
+                    <td>Industry: @Model.Industry</td>
                 </tr>
             </tbody>
         </table>
@@ -25,7 +25,7 @@
         <br>
 
         <h3>Company Employees</h3>
-        <table>
+        <table class="table">
             <tbody>
                 @{
                     foreach (var employee in Model.Employees)

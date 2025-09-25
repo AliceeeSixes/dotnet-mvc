@@ -257,6 +257,10 @@
       "PackagePath": "staticwebassets/lib/jquery/dist/jquery.slim.min.map"
     },
     {
+      "Id": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/93a8e400-a940-4899-ad5e-16f09353136f.webp",
+      "PackagePath": "staticwebassets/uploads/93a8e400-a940-4899-ad5e-16f09353136f.webp"
+    },
+    {
       "Id": "obj/Debug/net9.0/staticwebassets/msbuild.build.dotnet-mvc.props",
       "PackagePath": "build\\dotnet-mvc.props"
     },

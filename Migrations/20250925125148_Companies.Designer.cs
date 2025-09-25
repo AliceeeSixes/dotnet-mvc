@@ -10,7 +10,7 @@ using dotnet_mvc.Models;
 namespace dotnet_mvc.Migrations
 {
     [DbContext(typeof(MvcDbContext))]
-    [Migration("20250924160609_Companies")]
+    [Migration("20250925125148_Companies")]
     partial class Companies
     {
         /// <inheritdoc />
@@ -24,6 +24,10 @@ namespace dotnet_mvc.Migrations
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("INTEGER");
+
+                    b.Property<string>("ImagePath")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
 
                     b.Property<string>("Industry")
                         .IsRequired()

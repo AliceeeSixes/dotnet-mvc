@@ -12,4 +12,6 @@ public class Company
 
     public ICollection<Employee>? Employees { get; set; }
 
+    public string ImagePath { get; set; }
+
 }

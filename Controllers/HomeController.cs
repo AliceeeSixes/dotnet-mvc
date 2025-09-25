@@ -2,6 +2,8 @@ using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 using dotnet_mvc.Models;
 using Microsoft.EntityFrameworkCore;
+using System.Threading.Tasks;
+using Microsoft.EntityFrameworkCore.Metadata.Internal;
 
 namespace dotnet_mvc.Controllers;
 
@@ -11,10 +13,13 @@ public class HomeController : Controller
 
     private readonly MvcDbContext _context;
 
-    public HomeController(ILogger<HomeController> logger, MvcDbContext context)
+    private readonly IWebHostEnvironment _webHost;
+
+    public HomeController(ILogger<HomeController> logger, MvcDbContext context, IWebHostEnvironment webHost)
     {
         _logger = logger;
         _context = context;
+        _webHost = webHost;
     }
 
     public IActionResult Index()
@@ -46,18 +51,56 @@ public class HomeController : Controller
         return View();
     }
 
-    public IActionResult CreateEditCompanyPost(Company model)
+    public async Task<IActionResult> CreateEditCompanyPost(Company model, IFormFile Logo)
     {
+        Console.WriteLine("test");
+        Console.WriteLine(model);
+        Console.WriteLine(Logo);
+
+        ModelState.Remove("Id");
+        if (!ModelState.IsValid)
+        {
+            foreach (var entry in ModelState)
+            {
+                foreach (var error in entry.Value.Errors)
+                {
+                    Console.WriteLine($"❌ Field: {entry.Key}, Error: {error.ErrorMessage}");
+                }
+            }
+        }
+
+        if (Logo != null)
+        {
+            string uploadsFolder = Path.Combine(_webHost.WebRootPath, "uploads");
+            // Make directory if not exists
+            if (!Directory.Exists(uploadsFolder))
+            {
+                Directory.CreateDirectory(uploadsFolder);
+            }
+
+            // Generate file path
+            var fileName = Guid.NewGuid().ToString() + Path.GetExtension(Logo.FileName);
+            var filePath = Path.Combine(uploadsFolder, fileName);
+
+            using (var stream = new FileStream(filePath, FileMode.Create))
+            {
+                await Logo.CopyToAsync(stream);
+            }
+
+            model.ImagePath = "/logos" + fileName;
+        }
+
+
         if (model.Id == 0)
-        {
-            _context.Companies.Add(model);
-        }
-        else
-        {
-            _context.Companies.Update(model);
-        }
+            {
+                _context.Companies.Add(model);
+            }
+            else
+            {
+                _context.Companies.Update(model);
+            }
         
-        _context.SaveChanges();
+        await _context.SaveChangesAsync();
 
         return RedirectToAction("Companies");
     }
@@ -85,6 +128,8 @@ public class HomeController : Controller
 
     public IActionResult CreateEditEmployee(int? id)
     {
+        var companies = _context.Companies.ToList();
+        ViewBag.Companies = companies;
         if (id != null)
         {
             var employeeInDb = _context.Employees.Where(employee => employee.Id == id).FirstOrDefault();
