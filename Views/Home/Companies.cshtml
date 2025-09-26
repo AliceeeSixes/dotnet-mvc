@@ -10,39 +10,34 @@
 
     <br />
 
-    <table class="table">
-        <thead>
-            <tr>
-                <th></th>
-                <th>Name</th>
-                <th>Industry</th>
-            </tr>
-        </thead>
+    <div class="">
+        <div class="d-flex flex-row justify-content-between">
+            <span class="w-10"></span>
+            <span class="w-20">Name</span>
+            <span class="w-20">Email</span>
+            <spam class="w-20">Website</span>
+        </div>
 
-        <tbody>
+        <div class="d-flex flex-column">
             @{
                 foreach (var company in Model)
                 {
                     
-                    <tr>
-                        <td>
-                            <a asp-action="ShowCompany" asp-route-id="@company.Id">
+                    <a class="d-flex flex-row justify-content-between" asp-action="ShowCompany" asp-route-id="@company.Id">
+                        <span class="w-10">
                             <img src="@company.ImagePath" height="40" width="40"/>
-                            </a>
-                        </td>
-                        <td>
-                            <a asp-action="ShowCompany" asp-route-id="@company.Id">
-                            <span>@company.Name</span>
-                            </a>
-                        </td>
-                        <td>
-                            <a asp-action="ShowCompany" asp-route-id="@company.Id">
-                            @company.Industry
-                            </a>
-                        </td>
-                    </tr>
+                        </span>
+
+                        <span class="w-20">@company.Name</span>
+
+
+                        <span class="w-20">@company.Email</span>
+
+                        <span class="w-20">@company.Website</span>
+
+                    </a>
                 }
             }
-        </tbody>
-    </table>
+        </div>
+    </div>
 </div>

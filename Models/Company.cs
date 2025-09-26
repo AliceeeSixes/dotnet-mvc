@@ -8,10 +8,12 @@ public class Company
 
     public string Name { get; set; }
 
-    public string Industry { get; set; }
+    public string? Email { get; set; }
+
+    public string? Website { get; set; }
 
     public ICollection<Employee>? Employees { get; set; }
 
-    public string ImagePath { get; set; }
+    public string? ImagePath { get; set; }
 
 }
