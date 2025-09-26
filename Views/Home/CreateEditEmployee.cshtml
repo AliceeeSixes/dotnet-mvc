@@ -9,13 +9,25 @@
 </div>
 
 <form asp-action="CreateEditEmployeePost" method="POST">
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Error"]</div>
+    }
+
+    
     <input hidden class="form-control" type="number" placeholder="0" asp-for="Id"/>
 
     <label class="mt-4">First Name</label>
-    <input class="form-control" type="text" placeholder="Company Inc." asp-for="FirstName"/>
+    <input class="form-control" type="text" asp-for="FirstName"/>
 
     <label class="mt-4">Last Name</label>
-    <input class="form-control" type="text" placeholder="Sales and Marketing" asp-for="LastName"/>
+    <input class="form-control" type="text" asp-for="LastName"/>
+
+    <label class="mt-4">Email</label>
+    <input class="form-control" type="email" asp-for="Email"/>
+
+    <label class="mt-4">Phone</label>
+    <input class="form-control" type="text" asp-for="Phone"/>
 
     <label class="mt-4">Company Id</label>
     <select class="form-control" asp-for="CompanyId">

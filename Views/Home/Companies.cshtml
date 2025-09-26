@@ -24,16 +24,16 @@
                 {
                     
                     <a class="d-flex flex-row justify-content-between" asp-action="ShowCompany" asp-route-id="@company.Id">
-                        <span class="w-10">
-                            <img src="@company.ImagePath" height="40" width="40"/>
-                        </span>
+                        <div class="w-10">
+                            <img src="@company.ImagePath" width="40"/>
+                        </div>
 
-                        <span class="w-20">@company.Name</span>
+                        <div class="w-20">@company.Name</div>
 
 
-                        <span class="w-20">@company.Email</span>
+                        <div class="w-20">@company.Email</div>
 
-                        <span class="w-20">@company.Website</span>
+                        <div class="w-20">@company.Website</div>
 
                     </a>
                 }

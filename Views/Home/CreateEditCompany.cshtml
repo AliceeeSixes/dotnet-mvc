@@ -9,6 +9,12 @@
 </div>
 
 <form asp-action="CreateEditCompanyPost" method="POST" enctype="multipart/form-data">
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Error"]</div>
+    }
+
+
     <input hidden class="form-control" type="number" placeholder="0" asp-for="Id"/>
 
     <label class="mt-4">Name</label>

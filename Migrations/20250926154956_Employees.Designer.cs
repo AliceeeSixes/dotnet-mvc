@@ -10,8 +10,8 @@ using dotnet_mvc.Models;
 namespace dotnet_mvc.Migrations
 {
     [DbContext(typeof(MvcDbContext))]
-    [Migration("20250926091508_Companies")]
-    partial class Companies
+    [Migration("20250926154956_Employees")]
+    partial class Employees
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -52,12 +52,18 @@ namespace dotnet_mvc.Migrations
                     b.Property<int>("CompanyId")
                         .HasColumnType("INTEGER");
 
+                    b.Property<string>("Email")
+                        .HasColumnType("TEXT");
+
                     b.Property<string>("FirstName")
                         .IsRequired()
                         .HasColumnType("TEXT");
 
                     b.Property<string>("LastName")
                         .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("Phone")
                         .HasColumnType("TEXT");
 
                     b.HasKey("Id");

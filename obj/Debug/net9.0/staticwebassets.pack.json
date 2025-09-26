@@ -257,12 +257,8 @@
       "PackagePath": "staticwebassets/lib/jquery/dist/jquery.slim.min.map"
     },
     {
-      "Id": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/07e5ab97-2c67-4079-89df-0ea692be83da.webp",
-      "PackagePath": "staticwebassets/uploads/07e5ab97-2c67-4079-89df-0ea692be83da.webp"
-    },
-    {
-      "Id": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/d95cabaa-cddb-4755-b90b-7c0cceef6241.webp",
-      "PackagePath": "staticwebassets/uploads/d95cabaa-cddb-4755-b90b-7c0cceef6241.webp"
+      "Id": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/40f5a686-7eab-421f-bc1d-759982905575.jpg",
+      "PackagePath": "staticwebassets/uploads/40f5a686-7eab-421f-bc1d-759982905575.jpg"
     },
     {
       "Id": "obj/Debug/net9.0/staticwebassets/msbuild.build.dotnet-mvc.props",
