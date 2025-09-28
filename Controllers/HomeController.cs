@@ -156,7 +156,7 @@ public class HomeController : Controller
     // Employees
     public IActionResult Employees()
     {
-        var allEmployees = _context.Employees.ToList();
+        var allEmployees = _context.Employees.Include("Company").ToList();
         return View(allEmployees);
     }
 

@@ -10,12 +10,12 @@
 
     <br />
 
-    <div class="">
+    <div class="mt-5 border border-secondary-subtle">
         <div class="d-flex flex-row justify-content-between">
-            <span class="w-10"></span>
-            <span class="w-20">Name</span>
-            <span class="w-20">Email</span>
-            <spam class="w-20">Website</span>
+            <div class="col bg-primary-subtle p-1">Logo</div>
+            <div class="col bg-primary-subtle p-1">Name</div>
+            <div class="col bg-primary-subtle p-1">Email</div>
+            <div class="col bg-primary-subtle p-1">Website</div>
         </div>
 
         <div class="d-flex flex-column">
@@ -23,17 +23,16 @@
                 foreach (var company in Model)
                 {
                     
-                    <a class="d-flex flex-row justify-content-between" asp-action="ShowCompany" asp-route-id="@company.Id">
-                        <div class="w-10">
+                    <a class="d-flex flex-row justify-content-between border-top border-secondary-subtle text-decoration-none text-reset" asp-action="ShowCompany" asp-route-id="@company.Id">
+                        <div class="col bg-secondary-subtle p-1">
                             <img src="@company.ImagePath" width="40"/>
                         </div>
 
-                        <div class="w-20">@company.Name</div>
+                        <div class="col bg-secondary-subtle p-1">@company.Name</div>
 
+                        <div class="col bg-secondary-subtle p-1">@company.Email</div>
 
-                        <div class="w-20">@company.Email</div>
-
-                        <div class="w-20">@company.Website</div>
+                        <div class="col bg-secondary-subtle p-1">@company.Website</div>
 
                     </a>
                 }

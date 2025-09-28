@@ -10,33 +10,32 @@
 
     <br />
 
-    <table class="table">
-        <thead>
-            <tr>
-                <th>First Name</th>
-                <th>Last Name</th>
-                <th>Actions</th>
-            </tr>
-        </thead>
+    <div class="mt-5 border border-secondary-subtle">
+        <div class="d-flex flex-row justify-content-between">
+            <div class="col bg-primary-subtle p-1">First Name</div>
+            <div class="col bg-primary-subtle p-1">Last Name</div>
+            <div class="col bg-primary-subtle p-1">Company</div>
+        </div>
 
-        <tbody>
+        <div class="d-flex flex-column">
             @{
                 foreach (var employee in Model)
                 {
-                    <tr>
-                        <td>
+                    <a class="d-flex flex-row justify-content-between border-top border-secondary-subtle text-decoration-none text-reset" asp-action="ShowEmployee" asp-route-id="@employee.Id">
+                        <div class="col bg-secondary-subtle p-1">
                             @employee.FirstName
-                        </td>
-                        <td>
+                        </div>
+
+                        <div class="col bg-secondary-subtle p-1">
                             @employee.LastName
-                        </td>
-                        <td>
-                            <a asp-action="CreateEditEmployee" asp-route-id="@employee.Id">Edit</a>
-                            <a asp-action="DeleteEmployee" asp-route-id="@employee.Id">Delete</a>
-                        </td>
-                    </tr>
+                        </div>
+
+                        <div class="col bg-secondary-subtle p-1">
+                            @employee.Company.Name
+                        </div>
+                    </a>
                 }
             }
-        </tbody>
+        </div>
     </table>
 </div>
