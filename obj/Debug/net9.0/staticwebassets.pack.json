@@ -257,8 +257,16 @@
       "PackagePath": "staticwebassets/lib/jquery/dist/jquery.slim.min.map"
     },
     {
-      "Id": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/40f5a686-7eab-421f-bc1d-759982905575.jpg",
-      "PackagePath": "staticwebassets/uploads/40f5a686-7eab-421f-bc1d-759982905575.jpg"
+      "Id": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/SoundCloud-Logo.png",
+      "PackagePath": "staticwebassets/uploads/SoundCloud-Logo.png"
+    },
+    {
+      "Id": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/discord.png",
+      "PackagePath": "staticwebassets/uploads/discord.png"
+    },
+    {
+      "Id": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/netmatters_logo.png",
+      "PackagePath": "staticwebassets/uploads/netmatters_logo.png"
     },
     {
       "Id": "obj/Debug/net9.0/staticwebassets/msbuild.build.dotnet-mvc.props",

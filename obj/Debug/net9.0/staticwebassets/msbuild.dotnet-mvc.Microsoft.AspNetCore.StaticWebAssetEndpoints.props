@@ -768,17 +768,41 @@
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-kR0ThRjy07\u002Bhq4p08nfdkjN\u002BpI94Gj2rK5lyE0buITU="}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1097"},{"Name":"Content-Type","Value":"text/plain"},{"Name":"ETag","Value":"\u0022kR0ThRjy07\u002Bhq4p08nfdkjN\u002BpI94Gj2rK5lyE0buITU=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Sep 2025 08:04:07 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
-    <StaticWebAssetEndpoint Include="_content/dotnet-mvc/uploads/40f5a686-7eab-421f-bc1d-759982905575.jpg">
-      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\40f5a686-7eab-421f-bc1d-759982905575.jpg'))</AssetFile>
+    <StaticWebAssetEndpoint Include="_content/dotnet-mvc/uploads/discord.ibb89uu380.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\discord.png'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-qAgBpNs1SA2uk3orbwB7dTPzHoFD2yVcSgFf1indYgs="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"296590"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022qAgBpNs1SA2uk3orbwB7dTPzHoFD2yVcSgFf1indYgs=\u0022"},{"Name":"Last-Modified","Value":"Fri, 26 Sep 2025 15:50:40 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ibb89uu380"},{"Name":"integrity","Value":"sha256-spOd9aSPQi/J1i8nDBgvB7X9WnozRHjqc69P216xLTs="},{"Name":"label","Value":"_content/dotnet-mvc/uploads/discord.png"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"10386"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022spOd9aSPQi/J1i8nDBgvB7X9WnozRHjqc69P216xLTs=\u0022"},{"Name":"Last-Modified","Value":"Mon, 29 Sep 2025 11:13:23 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
-    <StaticWebAssetEndpoint Include="_content/dotnet-mvc/uploads/40f5a686-7eab-421f-bc1d-759982905575.kt3sxl4yl6.jpg">
-      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\40f5a686-7eab-421f-bc1d-759982905575.jpg'))</AssetFile>
+    <StaticWebAssetEndpoint Include="_content/dotnet-mvc/uploads/discord.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\discord.png'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"kt3sxl4yl6"},{"Name":"integrity","Value":"sha256-qAgBpNs1SA2uk3orbwB7dTPzHoFD2yVcSgFf1indYgs="},{"Name":"label","Value":"_content/dotnet-mvc/uploads/40f5a686-7eab-421f-bc1d-759982905575.jpg"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"296590"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022qAgBpNs1SA2uk3orbwB7dTPzHoFD2yVcSgFf1indYgs=\u0022"},{"Name":"Last-Modified","Value":"Fri, 26 Sep 2025 15:50:40 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-spOd9aSPQi/J1i8nDBgvB7X9WnozRHjqc69P216xLTs="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"10386"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022spOd9aSPQi/J1i8nDBgvB7X9WnozRHjqc69P216xLTs=\u0022"},{"Name":"Last-Modified","Value":"Mon, 29 Sep 2025 11:13:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/dotnet-mvc/uploads/netmatters_logo.6t6vah3y5w.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\netmatters_logo.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"6t6vah3y5w"},{"Name":"integrity","Value":"sha256-OhKSS8orCvs0JosvbbG8f/LwaGckC218nLU0v79swm0="},{"Name":"label","Value":"_content/dotnet-mvc/uploads/netmatters_logo.png"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"18637"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022OhKSS8orCvs0JosvbbG8f/LwaGckC218nLU0v79swm0=\u0022"},{"Name":"Last-Modified","Value":"Mon, 29 Sep 2025 11:17:24 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/dotnet-mvc/uploads/netmatters_logo.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\netmatters_logo.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-OhKSS8orCvs0JosvbbG8f/LwaGckC218nLU0v79swm0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"18637"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022OhKSS8orCvs0JosvbbG8f/LwaGckC218nLU0v79swm0=\u0022"},{"Name":"Last-Modified","Value":"Mon, 29 Sep 2025 11:17:24 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/dotnet-mvc/uploads/SoundCloud-Logo.09gn7td4qi.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\SoundCloud-Logo.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"09gn7td4qi"},{"Name":"integrity","Value":"sha256-BH3XtfVwVqVStusJKWOoia/3i4\u002B\u002B4wQtf6hcnnCogeQ="},{"Name":"label","Value":"_content/dotnet-mvc/uploads/SoundCloud-Logo.png"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"199016"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022BH3XtfVwVqVStusJKWOoia/3i4\u002B\u002B4wQtf6hcnnCogeQ=\u0022"},{"Name":"Last-Modified","Value":"Mon, 29 Sep 2025 11:14:51 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/dotnet-mvc/uploads/SoundCloud-Logo.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\SoundCloud-Logo.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-BH3XtfVwVqVStusJKWOoia/3i4\u002B\u002B4wQtf6hcnnCogeQ="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"199016"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022BH3XtfVwVqVStusJKWOoia/3i4\u002B\u002B4wQtf6hcnnCogeQ=\u0022"},{"Name":"Last-Modified","Value":"Mon, 29 Sep 2025 11:14:51 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
   </ItemGroup>
 </Project>

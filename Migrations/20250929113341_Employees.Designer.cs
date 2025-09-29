@@ -10,8 +10,8 @@ using dotnet_mvc.Models;
 namespace dotnet_mvc.Migrations
 {
     [DbContext(typeof(MvcDbContext))]
-    [Migration("20250926154938_Companies")]
-    partial class Companies
+    [Migration("20250929113341_Employees")]
+    partial class Employees
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -41,6 +41,29 @@ namespace dotnet_mvc.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Companies");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            ImagePath = "/uploads/SoundCloud-Logo.png",
+                            Name = "Soundcloud",
+                            Website = "https://soundcloud.com/"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            ImagePath = "/uploads/discord.png",
+                            Name = "Discord",
+                            Website = "https://discord.com/"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            ImagePath = "/uploads/netmatters_logo.png",
+                            Name = "Netmatters",
+                            Website = "https://www.netmatters.co.uk/"
+                        });
                 });
 
             modelBuilder.Entity("dotnet_mvc.Models.Employee", b =>

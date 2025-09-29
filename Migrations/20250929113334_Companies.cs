@@ -2,6 +2,8 @@
 
 #nullable disable
 
+#pragma warning disable CA1814 // Prefer jagged arrays over multidimensional
+
 namespace dotnet_mvc.Migrations
 {
     /// <inheritdoc />
@@ -47,6 +49,16 @@ namespace dotnet_mvc.Migrations
                         principalTable: "Companies",
                         principalColumn: "Id",
                         onDelete: ReferentialAction.Cascade);
+                });
+
+            migrationBuilder.InsertData(
+                table: "Companies",
+                columns: new[] { "Id", "Email", "ImagePath", "Name", "Website" },
+                values: new object[,]
+                {
+                    { 1, null, "/uploads/SoundCloud-Logo.png", "Soundcloud", "https://soundcloud.com/" },
+                    { 2, null, "/uploads/discord.png", "Discord", "https://discord.com/" },
+                    { 3, null, "/uploads/netmatters_logo.png", "Netmatters", "https://www.netmatters.co.uk/" }
                 });
 
             migrationBuilder.CreateIndex(

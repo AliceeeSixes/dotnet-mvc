@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "qEAa7E6cMKniDjfDyfZ9Xvumfaeblv7WRhcbVSURXAo=",
+  "Hash": "GvLZde1hxtK3tKBgGOimko6LXeme2b52brbCLnzWEno=",
   "Source": "dotnet-mvc",
   "BasePath": "_content/dotnet-mvc",
   "Mode": "Default",
@@ -5351,12 +5351,12 @@
       "OriginalItemSpec": "wwwroot/lib/jquery/LICENSE.txt"
     },
     {
-      "Identity": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/40f5a686-7eab-421f-bc1d-759982905575.jpg",
+      "Identity": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/discord.png",
       "SourceId": "dotnet-mvc",
       "SourceType": "Discovered",
       "ContentRoot": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/",
       "BasePath": "_content/dotnet-mvc",
-      "RelativePath": "uploads/40f5a686-7eab-421f-bc1d-759982905575#[.{fingerprint}]?.jpg",
+      "RelativePath": "uploads/discord#[.{fingerprint}]?.png",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -5365,11 +5365,53 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "kt3sxl4yl6",
-      "Integrity": "qAgBpNs1SA2uk3orbwB7dTPzHoFD2yVcSgFf1indYgs=",
+      "Fingerprint": "ibb89uu380",
+      "Integrity": "spOd9aSPQi/J1i8nDBgvB7X9WnozRHjqc69P216xLTs=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/uploads/40f5a686-7eab-421f-bc1d-759982905575.jpg"
+      "OriginalItemSpec": "wwwroot/uploads/discord.png"
+    },
+    {
+      "Identity": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/netmatters_logo.png",
+      "SourceId": "dotnet-mvc",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/",
+      "BasePath": "_content/dotnet-mvc",
+      "RelativePath": "uploads/netmatters_logo#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "6t6vah3y5w",
+      "Integrity": "OhKSS8orCvs0JosvbbG8f/LwaGckC218nLU0v79swm0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/uploads/netmatters_logo.png"
+    },
+    {
+      "Identity": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/SoundCloud-Logo.png",
+      "SourceId": "dotnet-mvc",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/",
+      "BasePath": "_content/dotnet-mvc",
+      "RelativePath": "uploads/SoundCloud-Logo#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "09gn7td4qi",
+      "Integrity": "BH3XtfVwVqVStusJKWOoia/3i4++4wQtf6hcnnCogeQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/uploads/SoundCloud-Logo.png"
     }
   ],
   "Endpoints": [
@@ -33059,8 +33101,8 @@
       ]
     },
     {
-      "Route": "uploads/40f5a686-7eab-421f-bc1d-759982905575.jpg",
-      "AssetFile": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/40f5a686-7eab-421f-bc1d-759982905575.jpg",
+      "Route": "uploads/discord.ibb89uu380.png",
+      "AssetFile": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/discord.png",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -33069,56 +33111,19 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "296590"
+          "Value": "10386"
         },
         {
           "Name": "Content-Type",
-          "Value": "image/jpeg"
+          "Value": "image/png"
         },
         {
           "Name": "ETag",
-          "Value": "\"qAgBpNs1SA2uk3orbwB7dTPzHoFD2yVcSgFf1indYgs=\""
+          "Value": "\"spOd9aSPQi/J1i8nDBgvB7X9WnozRHjqc69P216xLTs=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Fri, 26 Sep 2025 15:50:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=3600, must-revalidate"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-qAgBpNs1SA2uk3orbwB7dTPzHoFD2yVcSgFf1indYgs="
-        }
-      ]
-    },
-    {
-      "Route": "uploads/40f5a686-7eab-421f-bc1d-759982905575.kt3sxl4yl6.jpg",
-      "AssetFile": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/40f5a686-7eab-421f-bc1d-759982905575.jpg",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "296590"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "image/jpeg"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"qAgBpNs1SA2uk3orbwB7dTPzHoFD2yVcSgFf1indYgs=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Fri, 26 Sep 2025 15:50:40 GMT"
+          "Value": "Mon, 29 Sep 2025 11:13:23 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -33128,15 +33133,216 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "kt3sxl4yl6"
+          "Value": "ibb89uu380"
         },
         {
           "Name": "label",
-          "Value": "uploads/40f5a686-7eab-421f-bc1d-759982905575.jpg"
+          "Value": "uploads/discord.png"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-qAgBpNs1SA2uk3orbwB7dTPzHoFD2yVcSgFf1indYgs="
+          "Value": "sha256-spOd9aSPQi/J1i8nDBgvB7X9WnozRHjqc69P216xLTs="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/discord.png",
+      "AssetFile": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/discord.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10386"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"spOd9aSPQi/J1i8nDBgvB7X9WnozRHjqc69P216xLTs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 29 Sep 2025 11:13:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-spOd9aSPQi/J1i8nDBgvB7X9WnozRHjqc69P216xLTs="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/netmatters_logo.6t6vah3y5w.png",
+      "AssetFile": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/netmatters_logo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18637"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"OhKSS8orCvs0JosvbbG8f/LwaGckC218nLU0v79swm0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 29 Sep 2025 11:17:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6t6vah3y5w"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/netmatters_logo.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-OhKSS8orCvs0JosvbbG8f/LwaGckC218nLU0v79swm0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/netmatters_logo.png",
+      "AssetFile": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/netmatters_logo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18637"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"OhKSS8orCvs0JosvbbG8f/LwaGckC218nLU0v79swm0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 29 Sep 2025 11:17:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-OhKSS8orCvs0JosvbbG8f/LwaGckC218nLU0v79swm0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/SoundCloud-Logo.09gn7td4qi.png",
+      "AssetFile": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/SoundCloud-Logo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "199016"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"BH3XtfVwVqVStusJKWOoia/3i4++4wQtf6hcnnCogeQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 29 Sep 2025 11:14:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "09gn7td4qi"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/SoundCloud-Logo.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-BH3XtfVwVqVStusJKWOoia/3i4++4wQtf6hcnnCogeQ="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/SoundCloud-Logo.png",
+      "AssetFile": "/home/alice/repos/SCS/dotnet-mvc/wwwroot/uploads/SoundCloud-Logo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "199016"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"BH3XtfVwVqVStusJKWOoia/3i4++4wQtf6hcnnCogeQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 29 Sep 2025 11:14:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-BH3XtfVwVqVStusJKWOoia/3i4++4wQtf6hcnnCogeQ="
         }
       ]
     }

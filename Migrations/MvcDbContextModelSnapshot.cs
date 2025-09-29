@@ -38,6 +38,29 @@ namespace dotnet_mvc.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Companies");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            ImagePath = "/uploads/SoundCloud-Logo.png",
+                            Name = "Soundcloud",
+                            Website = "https://soundcloud.com/"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            ImagePath = "/uploads/discord.png",
+                            Name = "Discord",
+                            Website = "https://discord.com/"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            ImagePath = "/uploads/netmatters_logo.png",
+                            Name = "Netmatters",
+                            Website = "https://www.netmatters.co.uk/"
+                        });
                 });
 
             modelBuilder.Entity("dotnet_mvc.Models.Employee", b =>
